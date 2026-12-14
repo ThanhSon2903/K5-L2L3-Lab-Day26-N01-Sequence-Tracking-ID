@@ -1,5 +1,4 @@
 # Biên bản kiểm chéo
-
 | Phase | Người kiểm → chủ khúc | Frame | Vật | Vấn đề | Đã sửa |
 |---|---|---|---|---|---|
 | P1 | 3 → 2 (Vũ Đức Toàn → Hoàng Quang Trường) | 9 | Pedestrian (x=14.8, y=-6.7) | Chỉ người 2 gán | Chưa |
@@ -14,3 +13,4 @@
 | P1 | 3 → 2 (Vũ Đức Toàn → Hoàng Quang Trường) | 9 | Pedestrian (x=14.8, y=-7.4) | Chỉ người 2 gán | Chưa |
 | P1 | 3 → 2 (Vũ Đức Toàn → Hoàng Quang Trường) | 9 | Pedestrian (x=14.3, y=-8.2) | Chỉ người 2 gán | Chưa |
 | P1 | 3 → 2 (Vũ Đức Toàn → Hoàng Quang Trường) | 9 | Pedestrian (x=14.8, y=-6.0) | Chỉ người 2 gán | Chưa |
+
