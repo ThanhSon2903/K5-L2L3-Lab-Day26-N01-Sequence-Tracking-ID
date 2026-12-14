@@ -1,1 +1,6 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+G01,Car,Xe con di chuyen chinh qua vung gối frame 9,0,14,1
+G02,Pedestrian,Nguoi di bo xuat hien o frame 9 (doi chieu khac_biet_p1.csv),9,18,2
+G03,Cyclist,Xe dap khuat tam nhin o frame 9 can kiem cheo,9,24,2
+G04,Van,Xe van do gan le duong o khuc cuoi,12,24,3
+G05,Truck,Xe tai lon o cuoi chuoi frame,18,24,4
